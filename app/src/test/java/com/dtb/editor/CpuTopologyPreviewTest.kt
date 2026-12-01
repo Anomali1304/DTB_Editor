@@ -325,6 +325,7 @@ class CpuTopologyPreviewTest {
             listOf(1, 3, 4),
             listOf(1, 5, 2),
             listOf(1, 2, 5),
+            listOf(2, 2, 4),
             listOf(4, 3)
         )
 
